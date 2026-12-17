@@ -154,14 +154,18 @@
     }
     .project:hover { transform: translateY(-7px); border-color: rgba(56,217,255,.65); box-shadow: 0 15px 38px rgba(0,0,0,.3); }
     .project-art {
-      height: 145px; display: grid; place-items: center; font-size: 2.6rem;
-      background: radial-gradient(circle at 72% 28%, rgba(56,217,255,.32), transparent 32%), linear-gradient(130deg,#102e48,#17132c 58%,#3a1020);
-      position: relative; overflow: hidden;
+      height: 180px; position: relative; overflow: hidden;
+      background: linear-gradient(135deg,#102e48,#17132c 58%,#3a1020);
     }
-    .project:nth-child(2) .project-art { background: radial-gradient(circle, rgba(139,68,255,.4), transparent 43%), linear-gradient(130deg,#14143b,#28102d); }
-    .project:nth-child(3) .project-art { background: radial-gradient(circle, rgba(56,217,255,.34), transparent 43%), linear-gradient(130deg,#102c42,#111a30); }
-    .project:nth-child(4) .project-art { background: radial-gradient(circle, rgba(255,49,85,.4), transparent 43%), linear-gradient(130deg,#351322,#11101d); }
-    .project-art::after { content:""; position:absolute; width:170%; height:1px; background:rgba(255,255,255,.18); transform:rotate(-28deg); }
+    .project-art img {
+      display: block; width: 100%; height: 100%; object-fit: cover;
+      transition: transform .55s ease, filter .4s ease;
+    }
+    .project:hover .project-art img { transform: scale(1.08); filter: saturate(1.12); }
+    .project-art::after {
+      content:""; position:absolute; inset:0; pointer-events:none;
+      background: linear-gradient(180deg, rgba(5,8,16,.02), rgba(5,8,16,.18));
+    }
     .project-content { padding: 17px; }
     .tag { color: var(--red); font-size: .67rem; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 800; }
     .project h3, .blog-card h3 { font-size: 1rem; margin: 7px 0 5px; }
@@ -274,10 +278,10 @@
           <p class="section-note">A few creative spaces and ideas. Replace these demo cards with your own projects whenever you're ready.</p>
         </div>
         <div class="project-grid">
-          <article class="project"><div class="project-art">✧</div><div class="project-content"><span class="tag">Web design</span><h3>Personal Portfolio</h3><p>A personal website built to share my work and ideas.</p><a class="project-link" href="#contact">Explore project ↗</a></div></article>
-          <article class="project"><div class="project-art">🎮</div><div class="project-content"><span class="tag">Gaming</span><h3>Gaming Universe</h3><p>A place for gaming interests, setups and creative concepts.</p><a class="project-link" href="#contact">Explore project ↗</a></div></article>
-          <article class="project"><div class="project-art">🌌</div><div class="project-content"><span class="tag">Anime</span><h3>Anime Gallery</h3><p>A collection of favourite anime-inspired visuals.</p><a class="project-link" href="#contact">Explore project ↗</a></div></article>
-          <article class="project"><div class="project-art">✒</div><div class="project-content"><span class="tag">Writing</span><h3>Dark Thoughts</h3><p>Notes, stories and reflections from my corner of the web.</p><a class="project-link" href="#blog">Read the blog ↗</a></div></article>
+          <article class="project"><div class="project-art"><img src="portfolio.jpg" alt="Personal portfolio project" loading="lazy"></div><div class="project-content"><span class="tag">Web design</span><h3>Personal Portfolio</h3><p>A personal website built to share my work and ideas.</p><a class="project-link" href="#contact">Explore project ↗</a></div></article>
+          <article class="project"><div class="project-art"><img src="gaming.jpg" alt="Gaming setup and interests" loading="lazy"></div><div class="project-content"><span class="tag">Gaming</span><h3>Gaming Universe</h3><p>A place for gaming interests, setups and creative concepts.</p><a class="project-link" href="#contact">Explore project ↗</a></div></article>
+          <article class="project"><div class="project-art"><img src="anime.jpg" alt="Anime gallery" loading="lazy"></div><div class="project-content"><span class="tag">Anime</span><h3>Anime Gallery</h3><p>A collection of favourite anime-inspired visuals.</p><a class="project-link" href="#contact">Explore project ↗</a></div></article>
+          <article class="project"><div class="project-art"><img src="writing.jpg" alt="Writing and dark thoughts" loading="lazy"></div><div class="project-content"><span class="tag">Writing</span><h3>Dark Thoughts</h3><p>Notes, stories and reflections from my corner of the web.</p><a class="project-link" href="#blog">Read the blog ↗</a></div></article>
         </div>
       </div>
     </section>
