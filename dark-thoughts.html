@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dark Thoughts | AZRAVEN</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080a13;
+    color: #f5f5fa;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 25px 8%;
+    background: #101321;
+    border-bottom: 1px solid #292e40;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ff315d;
+}
+
+.back {
+    text-decoration: none;
+    color: #38d9ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px 65px;
+    background: linear-gradient(135deg, #101a2c, #180d1b);
+}
+
+.hero small {
+    color: #ff315d;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #ff315d;
+}
+
+.hero p {
+    color: #aab2c5;
+    font-size: 17px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.section-title span {
+    color: #38d9ff;
+}
+
+.quote {
+    background: linear-gradient(135deg, #151b2d, #10111e);
+    border: 1px solid #30394e;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.quote:hover {
+    border-color: #ff315d;
+    transform: translateY(-5px);
+}
+
+.category {
+    color: #ff426b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.quote-text {
+    font-size: 21px;
+    margin: 18px 0;
+    line-height: 1.8;
+}
+
+.author {
+    color: #38d9ff;
+    font-size: 14px;
+}
+
+.date {
+    color: #858da2;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 1px solid #292e40;
+    color: #8992a8;
+}
+
+footer span {
+    color: #ff315d;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .quote {
+        padding: 22px;
+    }
+
+    .quote-text {
+        font-size: 18px;
+    }
+
+    .container {
+        margin: 40px auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        AZRA<span>VEN</span>
+    </div>
+
+    <a href="index.html#portfolio" class="back">
+        ← Back to Portfolio
+    </a>
+</header>
+
+<section class="hero">
+    <small>WORDS & IDEAS</small>
+
+    <h1>Dark <span>Thoughts</span></h1>
+
+    <p>
+        A collection of thoughts, feelings and words
+        from my own little world.
+    </p>
+</section>
+
+<main class="container">
+
+    <h2 class="section-title">
+        My <span>Collection</span>
+    </h2>
+
+    <!-- QUOTE 01 -->
+    <article class="quote">
+        <div class="category">PERSONAL THOUGHTS</div>
+
+        <p class="quote-text">
+            "Sometimes silence speaks louder
+            than a thousand words."
+        </p>
+
+        <div class="author">— AZRAVEN</div>
+
+        <div class="date">December 2026</div>
+    </article>
+
+    <!-- QUOTE 02 -->
+    <article class="quote">
+        <div class="category">DREAMS & LIFE</div>
+
+        <p class="quote-text">
+            "Every dream begins with a thought,
+            and every journey begins with a step."
+        </p>
+
+        <div class="author">— AZRAVEN</div>
+
+        <div class="date">December 2026</div>
+    </article>
+
+    <!-- QUOTE 03 -->
+    <article class="quote">
+        <div class="category">NIGHT THOUGHTS</div>
+
+        <p class="quote-text">
+            "The night is full of stories
+            that daylight never hears."
+        </p>
+
+        <div class="author">— AZRAVEN</div>
+
+        <div class="date">December 2026</div>
+    </article>
+
+    <!--
+    =================================
+    HOW TO ADD A NEW QUOTE
+    =================================
+
+    Copy the article below.
+    Paste it above the closing </main> tag.
+    Replace the text with your own quote.
+
+    <article class="quote">
+        <div class="category">YOUR CATEGORY</div>
+
+        <p class="quote-text">
+            "Write your own thoughts here."
+        </p>
+
+        <div class="author">— AZRAVEN</div>
+
+        <div class="date">Your Date</div>
+    </article>
+
+    =================================
+    -->
+
+</main>
+
+<footer>
+    © 2026 <span>AZRAVEN</span> |
+    All Rights Reserved
+</footer>
+
+</body>
+</html>
