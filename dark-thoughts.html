@@ -64,12 +64,12 @@ footer b{color:var(--red);letter-spacing:1px}
     entries.forEach((entry,index)=>{
       const article=document.createElement('article');
       article.className='thought';
-      const number=document.createElement('span');
-      number.className='number';
-      number.textContent='THOUGHT / '+String(index+1).padStart(2,'0');
+      const label=document.createElement('span');
+      label.className='number';
+      label.textContent='QUOTE';
       const paragraph=document.createElement('p');
       paragraph.textContent=entry;
-      article.append(number,paragraph);
+      article.append(label,paragraph);
       list.append(article);
     });
   } catch (error) {
