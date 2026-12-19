@@ -30,6 +30,7 @@ main{padding:12px 0 75px}
 .thought{position:relative;padding:25px 28px 24px;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:10px;background:linear-gradient(120deg,#111827eF,#0b101beF);box-shadow:0 12px 35px #0003}
 .thought p{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.05rem,2.4vw,1.32rem);line-height:1.85;color:#edf0f6;white-space:pre-wrap}
 .thought .number{display:block;color:var(--cyan);font:800 .65rem Inter,sans-serif;letter-spacing:2px;margin-bottom:10px}
+.thought .author{margin-top:12px;text-align:right;color:var(--red);font:700 .82rem Inter,sans-serif;letter-spacing:.4px}
 .status{padding:25px;border:1px dashed #ffffff35;border-radius:10px;color:var(--muted);text-align:center;background:#0b101b99}
 .status strong{display:block;color:#e8edf5;margin-bottom:6px}
 footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#8591a4;font-size:.76rem}
@@ -67,9 +68,22 @@ footer b{color:var(--red);letter-spacing:1px}
       const label=document.createElement('span');
       label.className='number';
       label.textContent='QUOTE';
+      const lines=entry.split(/\r?\n/);
+      const lastLine=(lines[lines.length-1]||'').trim();
+      let author='';
+      if (/^(?:--by:|by:)\s*/i.test(lastLine)) {
+        author=lastLine.replace(/^(?:--by:|by:)\s*/i,'').trim();
+        lines.pop();
+      }
       const paragraph=document.createElement('p');
-      paragraph.textContent=entry;
+      paragraph.textContent=lines.join('\n').trim();
       article.append(label,paragraph);
+      if(author){
+        const signature=document.createElement('div');
+        signature.className='author';
+        signature.textContent='— '+author;
+        article.append(signature);
+      }
       list.append(article);
     });
   } catch (error) {
