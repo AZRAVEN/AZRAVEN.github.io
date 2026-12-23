@@ -1,27 +1,10 @@
-AZRAVEN WEBSITE — GITHUB PAGES PACKAGE
+AZRAVEN IELTS LEARNING HUB
 
-FILES
-- index.html          Main website / homepage
-- portfolio.html      Portfolio page
-- gaming.html         Gaming Universe page
-- anime.html          Anime Gallery page
-- dark-thoughts.html  Dark Thoughts page
-- blog.html           Blog page
+Upload all five HTML files to the ROOT of your existing GitHub repository (the same level as index.html and portfolio.html).
 
-HOW TO UPLOAD
+Files: ielts.html, speaking.html, listening.html, writing.html, reading.html
 
-1. Open your AZRAVEN repository on GitHub.
-2. Click Add file > Upload files.
-3. Upload ALL files from the extracted folder (not the ZIP itself).
-4. Click Commit changes.
-5. Open Settings > Pages.
-6. Under Build and deployment, choose Deploy from a branch.
-7. Select branch "main" and folder "/ (root)", then Save.
-8. Wait for GitHub Pages to publish your site.
+Then add an IELTS card/link inside portfolio.html pointing to ielts.html. Example:
+<a href="ielts.html">IELTS Preparation</a>
 
-IMPORTANT
-- All navigation links are already connected. Clicking Gaming, Anime, etc. opens a separate HTML page.
-- These are separate pages under one GitHub Pages website/domain, not separate GitHub repositories.
-- The design currently uses CSS artwork placeholders, so missing image files will not break the pages.
-- To add a real profile photo later, replace the AZRAVEN text circle in index.html with an image.
-- Change the email and social links in index.html if needed.
+The four skill pages are already linked from ielts.html. Keep filenames unchanged.
