@@ -1,13 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://azraven.github.io/</loc></url>
-  <url><loc>https://azraven.github.io/portfolio.html</loc></url>
-  <url><loc>https://azraven.github.io/gaming.html</loc></url>
-  <url><loc>https://azraven.github.io/anime.html</loc></url>
-  <url><loc>https://azraven.github.io/dark-thoughts.html</loc></url>
-  <url><loc>https://azraven.github.io/ielts.html</loc></url>
-  <url><loc>https://azraven.github.io/speaking.html</loc></url>
-  <url><loc>https://azraven.github.io/listening.html</loc></url>
-  <url><loc>https://azraven.github.io/writing.html</loc></url>
-  <url><loc>https://azraven.github.io/reading.html</loc></url>
+
+  <url>
+    <loc>https://azraven.github.io/</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/portfolio.html</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/gaming.html</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/anime.html</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/dark-thoughts.html</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/ielts.html</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/speaking.html</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/listening.html</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/reading.html</loc>
+  </url>
+
+  <url>
+    <loc>https://azraven.github.io/writing.html</loc>
+  </url>
+
 </urlset>
