@@ -1,10 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="theme-color" content="#05070d">
-<title>AZRAVEN | Favourite Characters</title>
+<title>AZRAVEN | Character Collection</title>
 <style>
 :root{--bg:#05070d;--panel:#0c111b;--line:rgba(255,255,255,.10);--text:#edf2fa;--muted:#98a3b5;--accent:#9d7bff}
 *{box-sizing:border-box}
@@ -17,9 +16,9 @@ main{max-width:1180px;margin:auto;padding:45px 22px 70px}
 h1{font-size:clamp(32px,6vw,58px);margin:12px 0 10px;letter-spacing:-1.5px}
 .intro{color:var(--muted);line-height:1.7;margin:0 0 34px;max-width:650px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{overflow:hidden;background:linear-gradient(155deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:17px;transition:transform .25s,border-color .25s}
+.card{display:block;overflow:hidden;background:linear-gradient(155deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:17px;transition:transform .25s,border-color .25s;color:inherit;text-decoration:none}
 .card:hover{transform:translateY(-5px);border-color:rgba(157,123,255,.55)}
-.poster{height:290px;background:#101522;overflow:hidden}
+.poster{height:290px;background:#101522;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .poster img{width:100%;height:100%;object-fit:contain;display:block}
 .body{padding:17px 18px 20px}
 .tag{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:9px}
@@ -27,102 +26,27 @@ h2{font-size:20px;margin:0 0 8px}
 .desc{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
 footer{text-align:center;color:#687386;font-size:11px;padding:22px}
 @media(max-width:520px){main{padding-top:30px}.poster{height:260px}}
+
+.category-card .poster{height:260px}
+.category-card .poster img{object-fit:cover}
 </style>
 </head>
 <body>
-<header>
-  <div class="logo">AZRAVEN</div>
-  <a class="back" href="anime.html">← Back to Anime Gallery</a>
-</header>
+<header><div class="logo">AZRAVEN</div><a class="back" href="anime.html">← Back to Anime Gallery</a></header>
 <main>
-  <div class="eyebrow">ANIME UNIVERSE</div>
-  <h1>Favourite Characters</h1>
-  <p class="intro">A collection of characters worth remembering. Add as many characters as you want by editing the list below.</p>
-  <section class="grid" id="characterGrid"></section>
+<div class="eyebrow">ANIME UNIVERSE</div>
+<h1>Character Collection</h1>
+<p class="intro">Explore the characters collection. Choose a category to see its gallery.</p>
+<section class="grid">
+<a class="card category-card" href="male.html">
+  <div class="poster"><img src="images/male/male-cover.jpg" alt="Male anime characters"></div>
+  <div class="body"><div class="tag">CHARACTER CATEGORY</div><h2>Male Characters</h2><p class="desc">Explore your favourite male anime characters.</p></div>
+</a>
+<a class="card category-card" href="female.html">
+  <div class="poster"><img src="images/female/female-cover.jpg" alt="Female anime characters"></div>
+  <div class="body"><div class="tag">CHARACTER CATEGORY</div><h2>Female Characters</h2><p class="desc">Explore your favourite female anime characters.</p></div>
+</a>
+</section>
 </main>
 <footer>AZRAVEN · BEYOND THE ORDINARY</footer>
-
-<script>
-/*
-  HOW TO ADD CHARACTERS:
-  1. Upload each picture to: images/characters/
-  2. Add a new item inside the characters list below.
-  3. Keep the image filename exactly the same as the uploaded file.
-
-  Example:
-  {
-    image: "images/characters/itachi.jpg",
-    anime: "NARUTO SHIPPUDEN",
-    name: "Itachi Uchiha",
-    description: "A legendary shinobi."
-  },
-*/
-
-const characters = [
-  {
-    image: "images/characters/Shisui.jpg",
-    anime: "NARUTO SHIPPUDEN",
-    name: "Shisui Uchiha",
-    description: "Shisui the Teleporter,God of Genjutsu."
-  },
-  {
-    image: "images/characters/itachi.jpg",
-    anime: "NARUTO SHIPPUDEN",
-    name: "Itachi Uchiha",
-    description: "A legendary shinobi."
-  },
-  {
-    image: "images/characters/gojo.jpg",
-    anime: "JUJUTSU KAISEN",
-    name: "Gojo Satoru",
-    description: "The strongest modern sorcerer."
-  },
-  {
-    image: "images/characters/levi.jpg",
-    anime: "ATTACK ON TITAN",
-    name: "Levi Ackerman",
-    description: "Humanity's strongest soldier."
-  }
-];
-
-const grid = document.getElementById("characterGrid");
-
-characters.forEach(character => {
-  const card = document.createElement("article");
-  card.className = "card";
-
-  const poster = document.createElement("div");
-  poster.className = "poster";
-  const img = document.createElement("img");
-  img.src = character.image;
-  img.alt = character.name;
-  img.loading = "lazy";
-  img.onerror = () => {
-    img.alt = "Upload image: " + character.image;
-    img.style.display = "none";
-    poster.style.display = "grid";
-    poster.style.placeItems = "center";
-    poster.style.padding = "20px";
-    poster.style.color = "#98a3b5";
-    poster.textContent = "Image not found: " + character.image;
-  };
-  poster.appendChild(img);
-
-  const body = document.createElement("div");
-  body.className = "body";
-  const tag = document.createElement("div");
-  tag.className = "tag";
-  tag.textContent = character.anime;
-  const name = document.createElement("h2");
-  name.textContent = character.name;
-  const desc = document.createElement("p");
-  desc.className = "desc";
-  desc.textContent = character.description;
-
-  body.append(tag, name, desc);
-  card.append(poster, body);
-  grid.appendChild(card);
-});
-</script>
-</body>
-</html>
+</body></html>
