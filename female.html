@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#05070d">
 <title>AZRAVEN | Female Characters</title>
 <style>
-:root{--bg:#05070d;--panel:#0c111b;--line:rgba(255,255,255,.10);--text:#edf2fa;--muted:#98a3b5;--accent:#9d7bff}
+:root{--bg:#05070d;--line:rgba(255,255,255,.10);--text:#edf2fa;--muted:#98a3b5;--accent:#9d7bff}
 *{box-sizing:border-box}
 body{margin:0;background:radial-gradient(ellipse at top,#17152b 0%,#080b13 42%,var(--bg) 78%);color:var(--text);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
 header{max-width:1180px;margin:auto;padding:28px 22px 12px;display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -16,9 +17,8 @@ main{max-width:1180px;margin:auto;padding:45px 22px 70px}
 h1{font-size:clamp(32px,6vw,58px);margin:12px 0 10px;letter-spacing:-1.5px}
 .intro{color:var(--muted);line-height:1.7;margin:0 0 34px;max-width:650px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{display:block;overflow:hidden;background:linear-gradient(155deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:17px;transition:transform .25s,border-color .25s;color:inherit;text-decoration:none}
-.card:hover{transform:translateY(-5px);border-color:rgba(157,123,255,.55)}
-.poster{height:290px;background:#101522;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.card{overflow:hidden;background:linear-gradient(155deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:17px}
+.poster{height:290px;background:#101522;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#98a3b5;font-size:12px;text-align:center;padding:16px}
 .poster img{width:100%;height:100%;object-fit:contain;display:block}
 .body{padding:17px 18px 20px}
 .tag{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:9px}
@@ -33,80 +33,22 @@ footer{text-align:center;color:#687386;font-size:11px;padding:22px}
 <main>
 <div class="eyebrow">ANIME UNIVERSE · FEMALE CHARACTERS</div>
 <h1>Female Characters</h1>
-<p class="intro">Your female characters anime character collection. Add as many cards as you want in the characters list inside this file.</p>
-<section class="grid" id="characterGrid"></section>
+<p class="intro">Your female characters anime character collection.</p>
+<section class="grid">
+<article class="card">
+  <div class="poster"><img src="images/female/mikasa.jpg" alt="Mikasa Ackerman" onerror="this.style.display='none';this.parentElement.textContent='Upload image: images/female/mikasa.jpg';"></div>
+  <div class="body"><div class="tag">ATTACK ON TITAN</div><h2>Mikasa Ackerman</h2><p class="desc">A skilled and determined soldier.</p></div>
+</article>
+<article class="card">
+  <div class="poster"><img src="images/female/nezuko.jpg" alt="Nezuko Kamado" onerror="this.style.display='none';this.parentElement.textContent='Upload image: images/female/nezuko.jpg';"></div>
+  <div class="body"><div class="tag">DEMON SLAYER</div><h2>Nezuko Kamado</h2><p class="desc">A kind-hearted demon with great resolve.</p></div>
+</article>
+<article class="card">
+  <div class="poster"><img src="images/female/yor.jpg" alt="Yor Forger" onerror="this.style.display='none';this.parentElement.textContent='Upload image: images/female/yor.jpg';"></div>
+  <div class="body"><div class="tag">SPY X FAMILY</div><h2>Yor Forger</h2><p class="desc">A mysterious and capable fighter.</p></div>
+</article>
+</section>
 </main>
 <footer>AZRAVEN · BEYOND THE ORDINARY</footer>
-<script>
-/*
-HOW TO ADD MORE CHARACTERS:
-1. Upload the picture into images/female/
-2. Add another object inside the characters array.
-3. Match the filename exactly, including .jpg / .png / .webp.
-
-Example:
-{
-  image: "images/female/new-character.jpg",
-  anime: "ANIME NAME",
-  name: "Character Name",
-  description: "Write a short description."
-},
-*/
-const characters = [
-  {
-    image: "images/female/Marin Kitagawa.jpg",
-    anime: "My Dress Up Darling",
-    name: "Marin Kitagawa",
-    description: "A skilled and determined soldier."
-  },\n  {
-    image: "images/female/Mikasa.jpg",
-    anime: "ATTACK ON TITAN",
-    name: "Mikasa Ackerman",
-    description: "Marin Kitagawa is a vibrant gyaru and secret otaku who cosplays."
-  },\n  {
-    image: "images/female/Nezuko.jpg",
-    anime: "DEMON SLAYER",
-    name: "Nezuko Kamado",
-    description: "A kind-hearted demon with great resolve."
-  },\n  {
-    image: "images/female/Yor.jpg",
-    anime: "SPY X FAMILY",
-    name: "Yor Forger",
-    description: "A mysterious and capable fighter."
-  }
-];
-
-const grid = document.getElementById("characterGrid");
-characters.forEach(character => {
-  const card = document.createElement("article");
-  card.className = "card";
-  const poster = document.createElement("div");
-  poster.className = "poster";
-  const img = document.createElement("img");
-  img.src = character.image;
-  img.alt = character.name;
-  img.loading = "lazy";
-  img.onerror = () => {
-    img.style.display = "none";
-    poster.textContent = "Image not found: " + character.image;
-    poster.style.color = "#98a3b5";
-    poster.style.padding = "18px";
-    poster.style.textAlign = "center";
-  };
-  poster.appendChild(img);
-  const body = document.createElement("div");
-  body.className = "body";
-  const tag = document.createElement("div");
-  tag.className = "tag";
-  tag.textContent = character.anime;
-  const name = document.createElement("h2");
-  name.textContent = character.name;
-  const desc = document.createElement("p");
-  desc.className = "desc";
-  desc.textContent = character.description;
-  body.append(tag, name, desc);
-  card.append(poster, body);
-  grid.appendChild(card);
-});
-</script>
-</body></html>
+</body>
+</html>
